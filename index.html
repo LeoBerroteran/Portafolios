@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio de Leowens Berroteran — Desarrollador Web especializado en HTML, CSS, JavaScript y Tailwind. Explora mis proyectos y habilidades.">
+  <meta name="author" content="Leowens Berroteran">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://leowens.dev/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Leowens Berroteran — Desarrollador Web">
+  <meta property="og:description" content="Portafolio profesional de Leowens Berroteran. Proyectos web, habilidades y contacto.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://leowens.dev/">
+  <meta property="og:image" content="https://leowens.dev/assets/images/Fotoperfil.jpeg">
+  <meta property="og:locale" content="es_ES">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Leowens Berroteran — Desarrollador Web">
+  <meta name="twitter:description" content="Portafolio profesional de Leowens Berroteran. Proyectos web, habilidades y contacto.">
+  <meta name="twitter:image" content="https://leowens.dev/assets/images/Fotoperfil.jpeg">
+
+  <title>Leowens Berroteran — Desarrollador Web</title>
+
+  <!-- JSON-LD: Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Leowens Berroteran",
+    "jobTitle": "Desarrollador Web",
+    "url": "https://leowens.dev",
+    "image": "https://leowens.dev/assets/images/Fotoperfil.jpeg",
+    "sameAs": [
+      "https://github.com/leowens",
+      "https://instagram.com/leowens"
+    ],
+    "knowsAbout": ["HTML", "CSS", "JavaScript", "Tailwind"],
+    "description": "Desarrollador Web especializado en crear experiencias digitales modernas y atractivas."
+  }
+  </script>
+
+  <!-- JSON-LD: ItemList (Portfolio) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Proyectos de Leowens Berroteran",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Copia de Youtube",
+        "description": "Réplica funcional de la interfaz de YouTube",
+        "image": "https://leowens.dev/assets/images/CopiaYT.PNG"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Copia de Netflix",
+        "description": "Réplica funcional de la interfaz de Netflix",
+        "image": "https://leowens.dev/assets/images/CopiaNT.PNG"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Lista de tareas",
+        "description": "Aplicación de gestión de tareas",
+        "image": "https://leowens.dev/assets/images/List.PNG"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Juego de Tic Tac Toe",
+        "description": "Juego clásico de tres en raya interactivo",
+        "image": "https://leowens.dev/assets/images/La vieja.PNG"
+      }
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD: WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Portafolio de Leowens Berroteran",
+    "url": "https://leowens.dev",
+    "description": "Portafolio profesional de desarrollo web"
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Remix Icon -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Custom Cursor -->
+  <div id="cursor-dot" class="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Navegación -->
+  <header>
+    <nav id="main-nav" role="navigation" aria-label="Navegación principal">
+      <div class="logo" aria-label="Logo">
+        <span class="logo-text">LB</span>
+        <span class="logo-dot"></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#hero" id="nav-inicio">Inicio</a></li>
+        <li><a href="#proyectos" id="nav-proyectos">Proyectos</a></li>
+        <li><a href="#habilidades" id="nav-habilidades">Habilidades</a></li>
+        <li><a href="#contacto" id="nav-contacto">Contacto</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-btn" aria-label="Cambiar tema">
+        <span class="theme-icon"><i class="ri-moon-line"></i></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" role="banner" aria-label="Presentación personal">
+      <canvas id="hero-particles" class="hero-particles" aria-hidden="true"></canvas>
+      <div class="hero-gradient-orbs" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+      </div>
+      <div class="hero-content">
+        <div class="profile-img">
+          <img src="assets/images/Fotoperfil.jpeg" alt="Foto de perfil de Leowens Berroteran" width="150" height="150">
+        </div>
+        <div class="hero-badge"><i class="ri-sparkling-2-fill"></i> Disponible para proyectos</div>
+        <h1 id="hero-title">Leowens Berroteran</h1>
+        <h2 id="hero-subtitle">Desarrollador Web</h2>
+        <p id="hero-description">Creo experiencias digitales modernas, funcionales y visualmente impactantes.</p>
+        <div class="hero-cta">
+          <a href="#proyectos" class="btn btn-primary" id="btn-ver-proyectos"><i class="ri-folder-3-line"></i> Ver proyectos</a>
+          <a href="#contacto" class="btn btn-outline" id="btn-contacto"><i class="ri-mail-send-line"></i> Contáctame</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" role="region" aria-label="Proyectos realizados">
+      <div class="section-header">
+        <span class="section-tag">Portafolio</span>
+        <h2>Mis Proyectos</h2>
+        <p class="section-subtitle">Una selección de trabajos que demuestran mis habilidades y creatividad.</p>
+      </div>
+      <div class="proyectos-grid">
+        <article class="tarjeta" id="proyecto-1">
+          <div class="tarjeta-img-wrapper">
+            <img src="assets/images/CopiaYT.PNG" alt="Proyecto Copia de YouTube" loading="lazy">
+            <div class="tarjeta-overlay">
+              <span class="tarjeta-category">Clon UI</span>
+            </div>
+          </div>
+          <div class="tarjeta-body">
+            <h3>Copia de YouTube</h3>
+            <p>Réplica fiel de la interfaz de YouTube con diseño responsivo.</p>
+            <div class="enlaces">
+              <a href="proyectos/YouTube/youtube.html" target="_blank" rel="noopener noreferrer" id="demo-1" class="enlace-demo">
+                <i class="ri-play-circle-line"></i> Demo
+              </a>
+              <a href="https://github.com/LeoBerroteran/YoutubeLEO3.git" target="_blank" rel="noopener noreferrer" id="code-1" class="enlace-code">
+                <i class="ri-code-s-slash-line"></i> Código
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="tarjeta" id="proyecto-2">
+          <div class="tarjeta-img-wrapper">
+            <img src="assets/images/CopiaNT.PNG" alt="Proyecto Copia de Netflix" loading="lazy">
+            <div class="tarjeta-overlay">
+              <span class="tarjeta-category">Clon UI</span>
+            </div>
+          </div>
+          <div class="tarjeta-body">
+            <h3>Copia de Netflix</h3>
+            <p>Réplica de la landing page de Netflix con efectos visuales.</p>
+            <div class="enlaces">
+              <a href="proyectos/Netflix/netflix.html" target="_blank" rel="noopener noreferrer" id="demo-2" class="enlace-demo">
+                <i class="ri-play-circle-line"></i> Demo
+              </a>
+              <a href="https://github.com/LeoBerroteran/Netflix.git" target="_blank" rel="noopener noreferrer" id="code-2" class="enlace-code">
+                <i class="ri-code-s-slash-line"></i> Código
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="tarjeta" id="proyecto-3">
+          <div class="tarjeta-img-wrapper">
+            <img src="assets/images/List.PNG" alt="Proyecto Lista de tareas" loading="lazy">
+            <div class="tarjeta-overlay">
+              <span class="tarjeta-category">App Web</span>
+            </div>
+          </div>
+          <div class="tarjeta-body">
+            <h3>Lista de Tareas</h3>
+            <p>Aplicación para gestionar tareas con interfaz intuitiva.</p>
+            <div class="enlaces">
+              <a href="proyectos/TO-DO list/index.html" target="_blank" rel="noopener noreferrer" id="demo-3" class="enlace-demo">
+                <i class="ri-play-circle-line"></i> Demo
+              </a>
+              <a href="https://github.com/LeoBerroteran/Javascript/tree/main/TO-DO%20list" target="_blank" rel="noopener noreferrer" id="code-3" class="enlace-code">
+                <i class="ri-code-s-slash-line"></i> Código
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="tarjeta" id="proyecto-4">
+          <div class="tarjeta-img-wrapper">
+            <img src="assets/images/La vieja.PNG" alt="Proyecto Juego Tic Tac Toe" loading="lazy">
+            <div class="tarjeta-overlay">
+              <span class="tarjeta-category">Juego</span>
+            </div>
+          </div>
+          <div class="tarjeta-body">
+            <h3>Tic Tac Toe</h3>
+            <p>Juego clásico de tres en raya con lógica interactiva.</p>
+            <div class="enlaces">
+              <a href="proyectos/La vieja/index.html" target="_blank" rel="noopener noreferrer" id="demo-4" class="enlace-demo">
+                <i class="ri-play-circle-line"></i> Demo
+              </a>
+              <a href="https://github.com/LeoBerroteran/Javascript/tree/main/La%20vieja" target="_blank" rel="noopener noreferrer" id="code-4" class="enlace-code">
+                <i class="ri-code-s-slash-line"></i> Código
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades" role="region" aria-label="Habilidades técnicas">
+      <div class="section-header">
+        <span class="section-tag">Tecnologías</span>
+        <h2>Mis Habilidades</h2>
+        <p class="section-subtitle">Las herramientas y tecnologías que domino para construir la web.</p>
+      </div>
+      <div class="skills-container">
+        <div class="skill" id="skill-html" data-level="90">
+          <span class="skill-icon"><i class="ri-html5-fill"></i></span>
+          <span class="skill-name">HTML</span>
+          <div class="skill-bar"><div class="skill-fill" style="--fill: 90%"></div></div>
+        </div>
+        <div class="skill" id="skill-css" data-level="85">
+          <span class="skill-icon"><i class="ri-css3-fill"></i></span>
+          <span class="skill-name">CSS</span>
+          <div class="skill-bar"><div class="skill-fill" style="--fill: 85%"></div></div>
+        </div>
+        <div class="skill" id="skill-js" data-level="75">
+          <span class="skill-icon"><i class="ri-javascript-fill"></i></span>
+          <span class="skill-name">JavaScript</span>
+          <div class="skill-bar"><div class="skill-fill" style="--fill: 75%"></div></div>
+        </div>
+        <div class="skill" id="skill-tailwind" data-level="70">
+          <span class="skill-icon"><i class="ri-tailwind-css-fill"></i></span>
+          <span class="skill-name">Tailwind</span>
+          <div class="skill-bar"><div class="skill-fill" style="--fill: 70%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" role="region" aria-label="Formulario de contacto">
+      <div class="section-header">
+        <span class="section-tag">Hablemos</span>
+        <h2>Contacto</h2>
+        <p class="section-subtitle">¿Tienes un proyecto en mente? Escríbeme y trabajemos juntos.</p>
+      </div>
+      <form id="contact-form" aria-label="Formulario de contacto">
+        <div class="form-group">
+          <input type="text" name="nombre" id="input-nombre" placeholder=" " required autocomplete="name">
+          <label for="input-nombre">Tu nombre</label>
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" id="input-email" placeholder=" " required autocomplete="email">
+          <label for="input-email">Tu email</label>
+        </div>
+        <div class="form-group">
+          <textarea name="mensaje" id="input-mensaje" placeholder=" " required></textarea>
+          <label for="input-mensaje">Tu mensaje</label>
+        </div>
+        <button type="submit" id="btn-enviar" class="btn btn-submit">
+          <span class="btn-text">Enviar mensaje</span>
+          <span class="btn-icon"><i class="ri-send-plane-fill"></i></span>
+        </button>
+      </form>
+      <div class="redes">
+        <a href="https://github.com/LeoBerroteran" target="_blank" rel="noopener noreferrer" id="social-github" class="red-social" aria-label="GitHub">
+          <span class="red-icon"><i class="ri-github-fill"></i></span>
+          <span>GitHub</span>
+        </a>
+        <a href="https://www.instagram.com/?flo=true" target="_blank" rel="noopener noreferrer" id="social-instagram" class="red-social" aria-label="Instagram">
+          <span class="red-icon"><i class="ri-instagram-line"></i></span>
+          <span>Instagram</span>
+        </a>
+        <a href="https://wa.me/+584120459744" target="_blank" rel="noopener noreferrer" id="social-whatsapp" class="red-social" aria-label="WhatsApp">
+          <span class="red-icon"><i class="ri-whatsapp-line"></i></span>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer role="contentinfo">
+    <div class="footer-content">
+      <div class="footer-logo">LB<span class="logo-dot"></span></div>
+      <p>&copy; 2026 Leowens Berroteran. Todos los derechos reservados.</p>
+      <p class="footer-tagline">Hecho con Microsoft Visual Studio Code</p>
+    </div>
+  </footer>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
